@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Actividades del club Noche Clara: observaciones, talleres y salidas a cielo oscuro.">
+  <title>Actividades · Noche Clara</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true">✦</span> Noche Clara</a>
+    <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="actividades.html" aria-current="page">Actividades</a>
+      <a href="galeria.html">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html" class="menu-cta">Reservar plaza</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion">
+      <p class="etiqueta">Programa de invierno</p>
+      <h1>Actividades</h1>
+      <p class="intro">Filtra por tipo de actividad y reserva tu plaza desde la página de contacto. Todas incluyen equipo y monitor; solo necesitas ropa de abrigo.</p>
+
+      <div class="filtros" role="group" aria-label="Filtrar actividades">
+        <button class="filtro activo" data-filtro="todas">Todas</button>
+        <button class="filtro" data-filtro="observacion">Observaciones</button>
+        <button class="filtro" data-filtro="taller">Talleres</button>
+        <button class="filtro" data-filtro="salida">Salidas</button>
+      </div>
+
+      <div class="rejilla" id="lista-actividades">
+        <article class="tarjeta actividad" data-tipo="observacion" id="observaciones">
+          <p class="tarjeta-meta">Viernes · 20:30 · Parque del Mirador</p>
+          <h2>La Luna y sus mares</h2>
+          <p>Recorrido por cráteres y mares lunares con telescopios de gran apertura. Ideal para la primera vez.</p>
+          <p class="precio">8 € <span>/ persona</span></p>
+          <a href="contacto.html?actividad=luna">Reservar →</a>
+        </article>
+        <article class="tarjeta actividad" data-tipo="taller" id="talleres">
+          <p class="tarjeta-meta">Sábado · 11:00 · Aula del club</p>
+          <h2>Empieza con prismáticos</h2>
+          <p>Qué mirar, cómo sujetarlos sin que tiemble la imagen y qué modelos merecen la pena según tu presupuesto.</p>
+          <p class="precio">12 € <span>/ persona</span></p>
+          <a href="contacto.html?actividad=prismaticos">Reservar →</a>
+        </article>
+        <article class="tarjeta actividad" data-tipo="salida">
+          <p class="tarjeta-meta">Sábado · 17:00 · Salida en autobús</p>
+          <h2>Noche de cielo oscuro</h2>
+          <p>Escapada a una zona sin contaminación lumínica para ver la Vía Láctea y lluvia de estrellas si el cielo acompaña.</p>
+          <p class="precio">25 € <span>/ persona</span></p>
+          <a href="contacto.html?actividad=cielo-oscuro">Reservar →</a>
+        </article>
+        <article class="tarjeta actividad" data-tipo="observacion">
+          <p class="tarjeta-meta">Jueves · 21:00 · Azotea del club</p>
+          <h2>Planetas de invierno</h2>
+          <p>Júpiter y sus lunas, los anillos de Saturno al atardecer y Marte ganando altura semana a semana.</p>
+          <p class="precio">8 € <span>/ persona</span></p>
+          <a href="contacto.html?actividad=planetas">Reservar →</a>
+        </article>
+        <article class="tarjeta actividad" data-tipo="taller">
+          <p class="tarjeta-meta">Domingo · 11:00 · Aula del club</p>
+          <h2>Orientarse sin aplicaciones</h2>
+          <p>Planisferio, estrella Polar y las constelaciones guía: el cielo como mapa, como se ha hecho siempre.</p>
+          <p class="precio">10 € <span>/ persona</span></p>
+          <a href="contacto.html?actividad=orientacion">Reservar →</a>
+        </article>
+        <article class="tarjeta actividad" data-tipo="salida">
+          <p class="tarjeta-meta">Domingo · 06:30 · Salida en autobús</p>
+          <h2>Amanecer y Sol seguro</h2>
+          <p>Observación solar con filtros homologados: manchas, fáculas y por qué nunca se mira al Sol sin protección.</p>
+          <p class="precio">15 € <span>/ persona</span></p>
+          <a href="contacto.html?actividad=sol">Reservar →</a>
+        </article>
+      </div>
+      <p class="aviso" id="sin-resultados" hidden>No hay actividades de este tipo ahora mismo. Prueba con otro filtro.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Noche Clara</strong> · Club ficticio creado como práctica web.</p>
+    <nav aria-label="Enlaces del pie">
+      <a href="index.html">Inicio</a>
+      <a href="galeria.html">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p>© <span data-anio></span> Noche Clara</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

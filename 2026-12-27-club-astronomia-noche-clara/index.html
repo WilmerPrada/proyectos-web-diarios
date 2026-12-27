@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Noche Clara, club ficticio de astronomía: observaciones, talleres y salidas para mirar el cielo.">
+  <title>Noche Clara · Club de astronomía</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true">✦</span> Noche Clara</a>
+    <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="actividades.html">Actividades</a>
+      <a href="galeria.html">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html" class="menu-cta">Reservar plaza</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe">
+      <canvas id="estrellas" aria-hidden="true"></canvas>
+      <div class="heroe-texto">
+        <p class="etiqueta">Club de astronomía · Proyecto de práctica</p>
+        <h1>El cielo se mira mejor en compañía</h1>
+        <p>Observaciones guiadas, talleres para empezar desde cero y salidas a cielos oscuros. Sin telescopio propio: nosotros ponemos el equipo y las historias.</p>
+        <div class="acciones">
+          <a class="boton" href="actividades.html">Ver actividades</a>
+          <a class="boton boton-claro" href="articulo.html">Leer la guía del mes</a>
+        </div>
+      </div>
+      <div class="luna" aria-hidden="true"></div>
+    </section>
+
+    <section class="seccion">
+      <h2>Qué hacemos</h2>
+      <p class="intro">Tres maneras de acercarte al cielo, pensadas para quien nunca ha mirado por un ocular y para quien ya reconoce las constelaciones.</p>
+      <div class="rejilla">
+        <article class="tarjeta">
+          <span class="tarjeta-icono" aria-hidden="true">🔭</span>
+          <h3>Observaciones guiadas</h3>
+          <p>Noches de telescopio con monitores que te enseñan a encontrar planetas, cúmulos y nebulosas paso a paso.</p>
+          <a href="actividades.html#observaciones">Ver fechas →</a>
+        </article>
+        <article class="tarjeta">
+          <span class="tarjeta-icono" aria-hidden="true">🪐</span>
+          <h3>Talleres de inicio</h3>
+          <p>Aprende a usar un planisferio, a orientarte con la Polar y a elegir tus primeros prismáticos sin gastar de más.</p>
+          <a href="actividades.html#talleres">Ver talleres →</a>
+        </article>
+        <article class="tarjeta">
+          <span class="tarjeta-icono" aria-hidden="true">🌌</span>
+          <h3>Salidas a cielo oscuro</h3>
+          <p>Escapadas mensuales lejos de la contaminación lumínica para ver la Vía Láctea a simple vista.</p>
+          <a href="galeria.html">Ver la galería →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-destacada">
+      <div>
+        <h2>Este mes en el cielo</h2>
+        <p>Orión domina las primeras horas de la noche y su nebulosa se distingue incluso con prismáticos. En nuestra guía te contamos cómo encontrarla y qué más mirar antes de que amanezca.</p>
+        <a class="boton" href="articulo.html">Abrir la guía de diciembre</a>
+      </div>
+      <ul class="datos">
+        <li><strong>18:30</strong><span>puesta de Sol aprox.</span></li>
+        <li><strong>21:00</strong><span>Orión bien alto</span></li>
+        <li><strong>4</strong><span>planetas visibles</span></li>
+      </ul>
+    </section>
+
+    <section class="seccion">
+      <h2>Voces del club</h2>
+      <div class="rejilla">
+        <blockquote class="cita">«Vine sin saber nada y en una noche ya encontraba Saturno sola.»<cite>— Marta, socia desde 2024</cite></blockquote>
+        <blockquote class="cita">«La salida a cielo oscuro me cambió la forma de mirar hacia arriba.»<cite>— Diego, socio desde 2023</cite></blockquote>
+        <blockquote class="cita">«El taller de prismáticos me ahorró una compra equivocada.»<cite>— Lucía, socia desde 2025</cite></blockquote>
+      </div>
+      <p class="centrado"><a class="boton" href="contacto.html">Quiero reservar una plaza</a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Noche Clara</strong> · Club ficticio creado como práctica web.</p>
+    <nav aria-label="Enlaces del pie">
+      <a href="actividades.html">Actividades</a>
+      <a href="galeria.html">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p>© <span data-anio></span> Noche Clara</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

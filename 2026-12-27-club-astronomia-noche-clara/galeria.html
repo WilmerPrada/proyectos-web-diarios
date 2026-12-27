@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galería ilustrada del club Noche Clara: escenas del cielo dibujadas con CSS.">
+  <title>Galería · Noche Clara</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true">✦</span> Noche Clara</a>
+    <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="actividades.html">Actividades</a>
+      <a href="galeria.html" aria-current="page">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html" class="menu-cta">Reservar plaza</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion">
+      <p class="etiqueta">Sin fotografías: todo CSS</p>
+      <h1>Galería del cielo</h1>
+      <p class="intro">Cada escena está dibujada solo con gradientes y sombras de CSS. Pulsa una tarjeta para verla en grande con su explicación.</p>
+
+      <div class="rejilla galeria">
+        <button class="escena escena-luna" data-titulo="La Luna creciente" data-texto="La luz rasante sobre el terminador lunar resalta cráteres y montañas. Es el mejor momento para observarla con telescopio.">
+          <span class="escena-nombre">La Luna creciente</span>
+        </button>
+        <button class="escena escena-orion" data-titulo="Orión, el cazador" data-texto="Su cinturón de tres estrellas alineadas es la señal más fácil del invierno. Bajo él cuelga la gran nebulosa, visible con prismáticos.">
+          <span class="escena-nombre">Orión, el cazador</span>
+        </button>
+        <button class="escena escena-via" data-titulo="La Vía Láctea" data-texto="Nuestra galaxia vista desde dentro: una banda lechosa que solo aparece lejos de las luces de la ciudad.">
+          <span class="escena-nombre">La Vía Láctea</span>
+        </button>
+        <button class="escena escena-saturno" data-titulo="Saturno y sus anillos" data-texto="El planeta más fotogénico del Sistema Solar. Con un telescopio modesto ya se distinguen los anillos separados del disco.">
+          <span class="escena-nombre">Saturno y sus anillos</span>
+        </button>
+        <button class="escena escena-amanecer" data-titulo="Amanecer en la sierra" data-texto="El final de una salida de cielo oscuro: café caliente, cuadernos de observación y el cielo tiñéndose de naranja.">
+          <span class="escena-nombre">Amanecer en la sierra</span>
+        </button>
+        <button class="escena escena-lluvia" data-titulo="Lluvia de estrellas" data-texto="Restos de cometas que se queman en la atmósfera. No hace falta telescopio: manta, paciencia y mirar a simple vista.">
+          <span class="escena-nombre">Lluvia de estrellas</span>
+        </button>
+      </div>
+
+      <p class="centrado">¿Quieres verlo en persona? <a href="actividades.html">Mira las próximas actividades</a> o <a href="contacto.html">reserva una plaza</a>.</p>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal-caja">
+      <button class="modal-cerrar" id="modal-cerrar" aria-label="Cerrar">✕</button>
+      <div class="modal-escena" id="modal-escena" aria-hidden="true"></div>
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-texto"></p>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <p><strong>Noche Clara</strong> · Club ficticio creado como práctica web.</p>
+    <nav aria-label="Enlaces del pie">
+      <a href="index.html">Inicio</a>
+      <a href="actividades.html">Actividades</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p>© <span data-anio></span> Noche Clara</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

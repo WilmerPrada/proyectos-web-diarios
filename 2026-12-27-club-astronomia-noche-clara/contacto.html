@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserva tu plaza en las actividades del club de astronomía Noche Clara.">
+  <title>Reservar plaza · Noche Clara</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="index.html"><span class="marca-icono" aria-hidden="true">✦</span> Noche Clara</a>
+    <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="actividades.html">Actividades</a>
+      <a href="galeria.html">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+      <a href="contacto.html" aria-current="page" class="menu-cta">Reservar plaza</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion">
+      <p class="etiqueta">Contacto y reservas</p>
+      <h1>Reserva tu plaza</h1>
+      <p class="intro">Elige actividad y fecha; te confirmaremos la plaza. Este formulario es una práctica: no envía datos a ningún servidor.</p>
+
+      <div class="dos-columnas">
+        <form id="form-reserva" class="formulario" novalidate>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" autocomplete="email" required>
+
+          <label for="actividad">Actividad</label>
+          <select id="actividad" name="actividad" required>
+            <option value="">Elige una actividad…</option>
+            <option value="luna">La Luna y sus mares (observación)</option>
+            <option value="prismaticos">Empieza con prismáticos (taller)</option>
+            <option value="cielo-oscuro">Noche de cielo oscuro (salida)</option>
+            <option value="planetas">Planetas de invierno (observación)</option>
+            <option value="orientacion">Orientarse sin aplicaciones (taller)</option>
+            <option value="sol">Amanecer y Sol seguro (salida)</option>
+          </select>
+
+          <label for="fecha">Fecha preferida</label>
+          <input id="fecha" name="fecha" type="date" required>
+
+          <label for="personas">Personas</label>
+          <input id="personas" name="personas" type="number" min="1" max="10" value="2" required>
+
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Venís con niños? ¿Necesitáis prismáticos?"></textarea>
+
+          <button class="boton" type="submit">Enviar reserva</button>
+          <p class="form-mensaje" id="form-mensaje" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="tarjeta info">
+          <h2>El club</h2>
+          <ul>
+            <li><strong>Sede:</strong> Calle de las Estrellas 12 (dirección ficticia)</li>
+            <li><strong>Horario:</strong> jueves a domingo, de 17:00 a 23:00</li>
+            <li><strong>Correo:</strong> hola@nocheclara.example</li>
+          </ul>
+          <h2>Antes de venir</h2>
+          <p>Consulta la <a href="articulo.html#consejos">guía de consejos prácticos</a> y, si el cielo está nublado, reprogramamos sin coste.</p>
+          <p><a href="actividades.html">Volver a actividades →</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Noche Clara</strong> · Club ficticio creado como práctica web.</p>
+    <nav aria-label="Enlaces del pie">
+      <a href="index.html">Inicio</a>
+      <a href="actividades.html">Actividades</a>
+      <a href="galeria.html">Galería</a>
+      <a href="articulo.html">Guía del cielo</a>
+    </nav>
+    <p>© <span data-anio></span> Noche Clara</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
