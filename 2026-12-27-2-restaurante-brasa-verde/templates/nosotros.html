@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block titulo %}Nosotros{% endblock %}
+{% block contenido %}
+<section class="page-hero"><div class="container">
+  <p class="eyebrow">Nosotros</p><h1>Una cocina pequeña<br>con ideas claras.</h1>
+  <p class="lead">Brasa Verde nace —en esta historia inventada— del deseo de cocinar como en casa, pero con técnica y respeto por el producto.</p>
+</div></section>
+
+<section class="section container split">
+  <div class="story-visual" aria-hidden="true"><span>Huerta<br>+<br>Brasa</span></div>
+  <div>
+    <h2>Nuestra historia</h2>
+    <p>Empezamos con una mesa larga, una parrilla y la obsesión de que cada verdura supiera a lo que es. Hoy seguimos igual: mercado por la mañana, brasa al mediodía y servicio cercano.</p>
+    <p>Creemos en cartas cortas, precios justos y sobremesas largas. Si un plato no nos emociona en cocina, no llega a la sala.</p>
+    <div class="mini-stats"><div><strong>8</strong><span>personas en el equipo ficticio</span></div><div><strong>40</strong><span>plazas en sala</span></div><div><strong>3</strong><span>cambios de carta al año</span></div></div>
+  </div>
+</section>
+
+<section class="section section-alt"><div class="container">
+  <div class="section-head"><p class="eyebrow">Valores</p><h2>Así trabajamos</h2></div>
+  <div class="cards">
+    <article class="value-card"><span aria-hidden="true">🌱</span><h3>Temporada real</h3><p>Si no está en su momento, no está en la carta.</p></article>
+    <article class="value-card"><span aria-hidden="true">🔥</span><h3>Fuego con cabeza</h3><p>La brasa realza; nunca disfraza.</p></article>
+    <article class="value-card"><span aria-hidden="true">🤝</span><h3>Trato cercano</h3><p>Recomendamos como a un amigo, sin vender humo.</p></article>
+  </div>
+</div></section>
+
+<section class="section container">
+  <div class="section-head"><p class="eyebrow">Testimonios ficticios</p><h2>La sala opina</h2></div>
+  <div class="cards">
+    {% for t in testimonios %}
+    <figure class="quote-card"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“{{ t.texto }}”</blockquote><figcaption><strong>{{ t.autor }}</strong><span>{{ t.detalle }}</span></figcaption></figure>
+    {% endfor %}
+  </div>
+  <p class="center"><a class="btn" href="{{ url_for('reserva') }}">Ven a conocernos</a></p>
+</section>
+{% endblock %}

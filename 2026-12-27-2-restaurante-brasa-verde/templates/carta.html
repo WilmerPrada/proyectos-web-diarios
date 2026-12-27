@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block titulo %}Carta{% endblock %}
+{% block contenido %}
+<section class="page-hero"><div class="container">
+  <p class="eyebrow">Carta de temporada</p><h1>Comer bien, sin prisa.</h1>
+  <p class="lead">Platos y precios inventados para esta práctica. Filtra por categoría y elige tu favorito.</p>
+</div></section>
+
+<section class="section container">
+  <div class="filters" role="group" aria-label="Filtrar la carta por categoría">
+    <button class="filter-btn is-active" type="button" data-filter="todos" aria-pressed="true">Todo</button>
+    <button class="filter-btn" type="button" data-filter="entrantes" aria-pressed="false">Entrantes</button>
+    <button class="filter-btn" type="button" data-filter="principales" aria-pressed="false">Principales</button>
+    <button class="filter-btn" type="button" data-filter="postres" aria-pressed="false">Postres</button>
+  </div>
+  <p class="filter-status" aria-live="polite"></p>
+  <div class="cards" id="lista-platos">
+    {% for plato in platos %}
+    <article class="dish-card" data-categoria="{{ plato.categoria }}">
+      <span class="badge">{{ plato.etiqueta }}</span>
+      <div class="dish-visual" aria-hidden="true">{{ plato.nombre[0] }}</div>
+      <p class="dish-cat">{{ plato.categoria|capitalize }}</p>
+      <h2>{{ plato.nombre }}</h2><p>{{ plato.descripcion }}</p>
+      <div class="dish-foot"><span class="price">{{ plato.precio }}</span><a href="{{ url_for('reserva') }}">Reservar →</a></div>
+    </article>
+    {% endfor %}
+  </div>
+  <div class="note-box"><strong>Alérgenos e intolerancias:</strong> en un restaurante real, pregunta siempre al equipo. Aquí todo es ficticio y de práctica.</div>
+</section>
+{% endblock %}

@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block titulo %}Viviendas · Horizonte{% endblock %}
+{% block contenido %}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow light">Catálogo ficticio</p>
+    <h1>Viviendas en venta</h1>
+    <p>Filtra por tipo, precio máximo y habitaciones. Todos los inmuebles y barrios son inventados.</p>
+  </div>
+</section>
+
+<section class="section container">
+  <form class="filter-bar" action="/viviendas" method="get" aria-label="Filtrar viviendas">
+    <label>Tipo
+      <select name="tipo">
+        <option value="">Todos</option>
+        {% for clave, nombre in tipos.items() %}
+        <option value="{{ clave }}" {% if tipo == clave %}selected{% endif %}>{{ nombre }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Precio máximo (€)
+      <input type="number" name="precio_max" min="0" step="5000" placeholder="Ej. 250000" value="{{ precio_max }}">
+    </label>
+    <label>Habitaciones mínimas
+      <select name="habitaciones_min">
+        <option value="">Cualquiera</option>
+        {% for n in [1,2,3,4] %}<option value="{{ n }}" {% if habitaciones_min == n %}selected{% endif %}>{{ n }} o más</option>{% endfor %}
+      </select>
+    </label>
+    <div class="filter-actions">
+      <button class="btn btn-primary" type="submit">Aplicar filtros</button>
+      <a class="btn btn-ghost" href="/viviendas">Limpiar</a>
+    </div>
+  </form>
+
+  <p class="results-count" role="status">{{ viviendas | length }} vivienda{% if viviendas | length != 1 %}s{% endif %} encontrada{% if viviendas | length != 1 %}s{% endif %}</p>
+
+  {% if viviendas %}
+  <div class="cards">
+    {% for v in viviendas %}{% include "_tarjeta.html" %}{% endfor %}
+  </div>
+  {% else %}
+  <div class="empty-state">
+    <h2>Sin resultados con esos filtros</h2>
+    <p>Prueba a ampliar el precio máximo o a elegir otro tipo de vivienda.</p>
+    <a class="btn btn-primary" href="/viviendas">Ver todo el catálogo</a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

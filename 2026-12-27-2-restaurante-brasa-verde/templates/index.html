@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block titulo %}Inicio{% endblock %}
+{% block contenido %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Cocina de huerta · Fuego lento</p>
+      <h1>Donde la huerta<br>se encuentra<br><em>con la brasa.</em></h1>
+      <p class="lead">Producto de temporada, recetas honestas y ese punto ahumado que convierte una comida en un recuerdo. Bienvenido a Brasa Verde.</p>
+      <div class="hero-actions">
+        <a class="btn" href="{{ url_for('reserva') }}">Reservar mesa</a>
+        <a class="btn btn-ghost" href="{{ url_for('carta') }}">Ver la carta →</a>
+      </div>
+      <ul class="hero-points">
+        <li>✓ Carta de temporada</li><li>✓ Opciones veganas</li><li>✓ Grupos hasta 12</li>
+      </ul>
+    </div>
+    <div class="hero-card" aria-label="Plato destacado de la casa">
+      <div class="plate" aria-hidden="true"><span class="plate-inner">✦</span></div>
+      <p class="hero-card-tag">Firma de la casa</p>
+      <h2>Berenjena a la brasa</h2>
+      <p>Berenjena ahumada, yogur especiado, granada y pan crujiente.</p>
+      <p class="price">13,00 €</p>
+    </div>
+  </div>
+</section>
+
+<section class="stats container" aria-label="Cifras del restaurante">
+  <div><strong>12+</strong><span>platos de temporada</span></div>
+  <div><strong>4,9/5</strong><span>valoración ficticia</span></div>
+  <div><strong>2018</strong><span>año inventado de apertura</span></div>
+  <div><strong>100%</strong><span>producto de mercado</span></div>
+</section>
+
+<section class="section container">
+  <div class="section-head">
+    <p class="eyebrow">Destacados</p>
+    <h2>Los favoritos de la casa</h2>
+    <p>Tres platos que resumen quiénes somos: huerta, fuego y un final dulce.</p>
+  </div>
+  <div class="cards">
+    {% for plato in destacados %}
+    <article class="dish-card">
+      <span class="badge">{{ plato.etiqueta }}</span>
+      <div class="dish-visual" aria-hidden="true">{{ plato.nombre[0] }}</div>
+      <h3>{{ plato.nombre }}</h3>
+      <p>{{ plato.descripcion }}</p>
+      <div class="dish-foot"><span class="price">{{ plato.precio }}</span><a href="{{ url_for('carta') }}">Ver en carta →</a></div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Nuestra forma de cocinar</p>
+      <h2>Sencillo, estacional y con humo en su justa medida</h2>
+      <p>Compramos cada mañana, encendemos la brasa al mediodía y dejamos que el producto mande. Sin artificios: buen aceite, sal en su punto y tiempo.</p>
+      <a class="btn btn-outline-dark" href="{{ url_for('nosotros') }}">Conócenos</a>
+    </div>
+    <ul class="feature-list">
+      <li><strong>Huerta primero</strong><span>Verdura protagonista, no acompañamiento.</span></li>
+      <li><strong>Brasa controlada</strong><span>Ahumado suave que suma, no tapa.</span></li>
+      <li><strong>Carta viva</strong><span>Cambia con el mercado y la estación.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section container">
+  <div class="section-head"><p class="eyebrow">Testimonios ficticios</p><h2>Lo que cuentan nuestros invitados</h2></div>
+  <div class="cards">
+    {% for t in testimonios %}
+    <figure class="quote-card"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><blockquote>“{{ t.texto }}”</blockquote><figcaption><strong>{{ t.autor }}</strong><span>{{ t.detalle }}</span></figcaption></figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="cta container">
+  <div><h2>¿Te guardamos una mesa?</h2><p>Reserva en menos de un minuto y ven a probar la temporada.</p></div>
+  <a class="btn btn-light" href="{{ url_for('reserva') }}">Reservar ahora</a>
+</section>
+{% endblock %}

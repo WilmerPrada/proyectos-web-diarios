@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contacto del gimnasio ficticio Pulso: formulario de práctica con validación en el navegador.">
+<title>Contacto — Pulso</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="container nav">
+  <a class="logo" href="index.html" aria-label="Pulso, inicio"><span class="logo-mark" aria-hidden="true">♥</span>PUL<span>SO</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menú" aria-controls="menu">☰</button>
+  <nav aria-label="Navegación principal"><ul class="menu" id="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="clases.html">Clases</a></li>
+    <li><a href="entrenadores.html">Entrenadores</a></li>
+    <li><a href="precios.html">Precios</a></li>
+    <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+  </ul></nav>
+  <a class="btn" href="contacto.html">Prueba gratis</a>
+</div></header>
+
+<main id="contenido">
+  <section class="hero" style="padding:3.5rem 0"><div class="container">
+    <span class="eyebrow">Contacto</span>
+    <h1>Cuéntanos tu objetivo</h1>
+    <p class="lead">Formulario de demostración: se valida en tu navegador y no envía ni guarda ningún dato.</p>
+  </div></section>
+
+  <section><div class="container two">
+    <div class="card">
+      <h2 style="font-size:1.6rem">Pide tu prueba gratis</h2>
+      <form id="contact-form" novalidate>
+        <div>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" aria-describedby="error-nombre">
+          <p class="error" id="error-nombre" role="alert"></p>
+        </div>
+        <div>
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="nombre@ejemplo.com" aria-describedby="error-email">
+          <p class="error" id="error-email" role="alert"></p>
+        </div>
+        <div>
+          <label for="objetivo">Tu objetivo</label>
+          <select id="objetivo" name="objetivo" aria-describedby="error-objetivo">
+            <option value="">Elige un objetivo…</option>
+            <option value="fuerza">Ganar fuerza y músculo</option>
+            <option value="peso">Perder peso</option>
+            <option value="salud">Salud y movilidad</option>
+            <option value="deporte">Rendimiento deportivo</option>
+          </select>
+          <p class="error" id="error-objetivo" role="alert"></p>
+        </div>
+        <div>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos tu experiencia y qué horario te viene bien…" aria-describedby="error-mensaje"></textarea>
+          <p class="error" id="error-mensaje" role="alert"></p>
+        </div>
+        <button class="btn" type="submit">Enviar mensaje (demo)</button>
+        <div class="success" id="form-success" tabindex="-1" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+    <div>
+      <article class="card" style="margin-bottom:1rem"><div class="icon" aria-hidden="true">📍</div><h3>Dónde estaríamos</h3><p>Calle del Ritmo, 12 (dirección ficticia)<br>Barrio de Ejemplo</p></article>
+      <article class="card" style="margin-bottom:1rem"><div class="icon" aria-hidden="true">🕐</div><h3>Horario ficticio</h3><p>Lunes a viernes: 6:30–22:30<br>Sábado: 9:00–20:00<br>Domingo: 9:00–14:00</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">💬</div><h3>Antes de venir</h3><p>Trae ropa cómoda, calzado de interior y una toalla. Revisa el <a href="clases.html">horario de clases</a> y los <a href="precios.html">planes</a> para elegir tu primera sesión.</p></article>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="container footer-grid">
+  <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">♥</span>PUL<span>SO</span></a>
+  <p>Gimnasio ficticio creado como práctica de diseño web.<br>Sin datos reales ni actividad comercial.</p></div>
+  <nav class="footer-links" aria-label="Enlaces del pie">
+    <a href="index.html">Inicio</a><a href="clases.html">Clases</a><a href="entrenadores.html">Entrenadores</a><a href="precios.html">Precios</a><a href="contacto.html">Contacto</a>
+  </nav>
+  <p>© <span data-year>2026</span> Pulso (ficticio)</p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Horario de clases del gimnasio ficticio Pulso, con filtro por tipo de clase.">
+<title>Clases y horario — Pulso</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="container nav">
+  <a class="logo" href="index.html" aria-label="Pulso, inicio"><span class="logo-mark" aria-hidden="true">♥</span>PUL<span>SO</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menú" aria-controls="menu">☰</button>
+  <nav aria-label="Navegación principal"><ul class="menu" id="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="clases.html" aria-current="page">Clases</a></li>
+    <li><a href="entrenadores.html">Entrenadores</a></li>
+    <li><a href="precios.html">Precios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul></nav>
+  <a class="btn" href="contacto.html">Prueba gratis</a>
+</div></header>
+
+<main id="contenido">
+  <section class="hero" style="padding:3.5rem 0"><div class="container">
+    <span class="eyebrow">Clases dirigidas</span>
+    <h1>Horario de clases</h1>
+    <p class="lead">Filtra por tipo de entrenamiento y encuentra tu hueco. Todas las clases admiten principiantes: el entrenador adapta la intensidad.</p>
+  </div></section>
+
+  <section><div class="container">
+    <div class="filters" role="group" aria-label="Filtrar clases por tipo">
+      <button class="filter-btn active" data-filter="todas" aria-pressed="true">Todas</button>
+      <button class="filter-btn" data-filter="fuerza" aria-pressed="false">Fuerza</button>
+      <button class="filter-btn" data-filter="cardio" aria-pressed="false">Cardio</button>
+      <button class="filter-btn" data-filter="mente" aria-pressed="false">Mente y cuerpo</button>
+      <button class="filter-btn" data-filter="baile" aria-pressed="false">Baile</button>
+    </div>
+    <p id="filter-status" role="status" aria-live="polite">Mostrando 10 clases.</p>
+    <div class="table-wrap"><table>
+      <caption>Horario semanal de ejemplo (ficticio)</caption>
+      <thead><tr><th scope="col">Día</th><th scope="col">Hora</th><th scope="col">Clase</th><th scope="col">Tipo</th><th scope="col">Entrenador/a</th><th scope="col">Duración</th></tr></thead>
+      <tbody>
+        <tr data-type="fuerza"><td>Lunes</td><td>07:30</td><td>Fuerza Total</td><td>Fuerza</td><td>Marcos Vidal</td><td>50 min</td></tr>
+        <tr data-type="cardio"><td>Lunes</td><td>19:00</td><td>Pulso HIIT</td><td>Cardio</td><td>Sara Quintana</td><td>35 min</td></tr>
+        <tr data-type="mente"><td>Martes</td><td>08:00</td><td>Yoga &amp; Movilidad</td><td>Mente y cuerpo</td><td>Elena Torres</td><td>55 min</td></tr>
+        <tr data-type="baile"><td>Martes</td><td>20:00</td><td>Ritmo Latino</td><td>Baile</td><td>Camila Rojas</td><td>45 min</td></tr>
+        <tr data-type="fuerza"><td>Miércoles</td><td>18:30</td><td>Power Core</td><td>Fuerza</td><td>Iván Serrano</td><td>40 min</td></tr>
+        <tr data-type="cardio"><td>Miércoles</td><td>19:30</td><td>Ciclo Indoor</td><td>Cardio</td><td>Sara Quintana</td><td>45 min</td></tr>
+        <tr data-type="mente"><td>Jueves</td><td>07:30</td><td>Pilates Suelo</td><td>Mente y cuerpo</td><td>Elena Torres</td><td>50 min</td></tr>
+        <tr data-type="fuerza"><td>Viernes</td><td>19:00</td><td>Fuerza Total</td><td>Fuerza</td><td>Marcos Vidal</td><td>50 min</td></tr>
+        <tr data-type="baile"><td>Sábado</td><td>11:00</td><td>Ritmo Latino</td><td>Baile</td><td>Camila Rojas</td><td>45 min</td></tr>
+        <tr data-type="mente"><td>Domingo</td><td>10:30</td><td>Yoga &amp; Movilidad</td><td>Mente y cuerpo</td><td>Nora Benítez</td><td>55 min</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="grid" style="margin-top:2.5rem">
+      <article class="card"><div class="icon" aria-hidden="true">🏋️</div><h3>Fuerza</h3><p>Construye músculo y hueso fuerte con cargas progresivas y técnica cuidada.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">🔥</div><h3>Cardio</h3><p>Mejora tu corazón y tu resistencia con intervalos y ciclo indoor.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">🧘</div><h3>Mente y cuerpo</h3><p>Yoga y pilates para moverte mejor, respirar y recuperarte.</p></article>
+    </div>
+    <div class="cta" style="margin-top:2.5rem">
+      <div><h2 style="margin:0">Reserva tu primera clase</h2><p style="color:var(--muted);margin:.4rem 0 0">Las clases están incluidas en los planes Completo y Premium.</p></div>
+      <a class="btn" href="precios.html">Ver planes</a>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="container footer-grid">
+  <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">♥</span>PUL<span>SO</span></a>
+  <p>Gimnasio ficticio creado como práctica de diseño web.<br>Sin datos reales ni actividad comercial.</p></div>
+  <nav class="footer-links" aria-label="Enlaces del pie">
+    <a href="index.html">Inicio</a><a href="clases.html">Clases</a><a href="entrenadores.html">Entrenadores</a><a href="precios.html">Precios</a><a href="contacto.html">Contacto</a>
+  </nav>
+  <p>© <span data-year>2026</span> Pulso (ficticio)</p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

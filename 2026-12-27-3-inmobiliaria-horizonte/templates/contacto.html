@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block titulo %}Contacto · Horizonte{% endblock %}
+{% block contenido %}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow light">Contacto</p>
+    <h1>Cuéntanos qué buscas</h1>
+    <p>Formulario de práctica: el mensaje se guarda solo en memoria del servidor y no se envía a ningún correo.</p>
+  </div>
+</section>
+
+<section class="section container">
+  <div class="contact-grid">
+    <div>
+      {% if enviado %}
+      <div class="alert alert-success" role="status">
+        <h2>¡Gracias, {{ nombre }}!</h2>
+        <p>Tu mensaje se ha guardado correctamente en memoria. En una inmobiliaria real, aquí recibirías la confirmación de envío.</p>
+        <a class="btn btn-primary" href="/viviendas">Seguir explorando viviendas</a>
+      </div>
+      {% else %}
+        {% if errores %}
+        <div class="alert alert-error" role="alert">
+          <h2>Revisa el formulario</h2>
+          <ul>{% for e in errores %}<li>{{ e }}</li>{% endfor %}</ul>
+        </div>
+        {% endif %}
+      <form class="contact-form" action="/contacto" method="post" novalidate>
+        <label>Nombre *
+          <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre"
+                 value="{{ datos.nombre if datos else '' }}">
+        </label>
+        <label>Correo electrónico *
+          <input type="email" name="email" required autocomplete="email" placeholder="nombre@ejemplo.com"
+                 value="{{ datos.email if datos else '' }}">
+        </label>
+        <label>Asunto
+          <select name="asunto">
+            {% for opcion in ["Consulta general", "Quiero visitar una vivienda", "Quiero vender", "Valoración orientativa"] %}
+            <option {% if datos and datos.asunto == opcion %}selected{% endif %}>{{ opcion }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>Mensaje *
+          <textarea name="mensaje" rows="6" required minlength="10"
+                    placeholder="Cuéntanos qué tipo de vivienda buscas, zona y presupuesto orientativo…">{{ datos.mensaje if datos else '' }}</textarea>
+        </label>
+        <button class="btn btn-primary btn-block" type="submit">Enviar mensaje</button>
+        <p class="fine-print">Demostración sin envío real. No introduzcas datos sensibles.</p>
+      </form>
+      {% endif %}
+    </div>
+    <aside class="contact-aside">
+      <div class="info-card">
+        <h2>Antes de escribir</h2>
+        <ul class="check-list">
+          <li>Indica tipo de vivienda y habitaciones.</li>
+          <li>Añade tu presupuesto orientativo.</li>
+          <li>Cuéntanos qué zonas te gustan.</li>
+        </ul>
+      </div>
+      <div class="info-card dark">
+        <h2>Horario orientativo</h2>
+        <p>Lunes a viernes · 9:30 – 19:30<br>Sábados · 10:00 – 14:00</p>
+        <p class="fine-print light">Sin dirección, teléfono ni correo reales: es una marca ficticia.</p>
+      </div>
+      <a class="mini-cta" href="/viviendas?precio_max=200000">
+        <span>¿Presupuesto ajustado?</span>
+        <strong>Viviendas hasta 200.000 € →</strong>
+      </a>
+    </aside>
+  </div>
+</section>
+{% endblock %}

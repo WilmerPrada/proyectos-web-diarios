@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Planes y precios ficticios del gimnasio Pulso, con comparativa y calculadora de IMC.">
+<title>Precios y planes — Pulso</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="container nav">
+  <a class="logo" href="index.html" aria-label="Pulso, inicio"><span class="logo-mark" aria-hidden="true">♥</span>PUL<span>SO</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menú" aria-controls="menu">☰</button>
+  <nav aria-label="Navegación principal"><ul class="menu" id="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="clases.html">Clases</a></li>
+    <li><a href="entrenadores.html">Entrenadores</a></li>
+    <li><a href="precios.html" aria-current="page">Precios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul></nav>
+  <a class="btn" href="contacto.html">Prueba gratis</a>
+</div></header>
+
+<main id="contenido">
+  <section class="hero" style="padding:3.5rem 0"><div class="container">
+    <span class="eyebrow">Planes</span>
+    <h1>Precios claros, sin permanencia</h1>
+    <p class="lead">Tres planes inventados para esta práctica. Todos incluyen sesión de prueba y cancelación en cualquier momento.</p>
+  </div></section>
+
+  <section><div class="container">
+    <div class="grid">
+      <article class="card"><h3>Base</h3><p class="price">24 €<small>/mes</small></p><p>Para entrenar por tu cuenta.</p><ul><li>Sala de musculación</li><li>Horario completo</li><li>Vestuarios y taquillas</li></ul><a class="btn ghost" href="contacto.html">Elegir Base</a></article>
+      <article class="card featured"><span class="badge">Más elegido</span><h3>Completo</h3><p class="price">39 €<small>/mes</small></p><p>Clases y acompañamiento mensual.</p><ul><li>Todo lo de Base</li><li>Clases dirigidas ilimitadas</li><li>1 sesión personal al mes</li></ul><a class="btn" href="contacto.html">Elegir Completo</a></article>
+      <article class="card"><h3>Premium</h3><p class="price">59 €<small>/mes</small></p><p>Máximo seguimiento personal.</p><ul><li>Todo lo de Completo</li><li>4 sesiones personales al mes</li><li>Plan de nutrición básico</li><li>Invitado 1 vez al mes</li></ul><a class="btn ghost" href="contacto.html">Elegir Premium</a></article>
+    </div>
+
+    <div class="section-head" style="margin-top:3.5rem"><span class="tag">Comparativa</span><h2>Qué incluye cada plan</h2></div>
+    <div class="table-wrap"><table class="compare">
+      <caption>Comparativa de planes (ficticia)</caption>
+      <thead><tr><th scope="col">Prestación</th><th scope="col">Base</th><th scope="col">Completo</th><th scope="col">Premium</th></tr></thead>
+      <tbody>
+        <tr><td>Sala de musculación</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><td>Clases dirigidas</td><td class="no">—</td><td class="yes">Ilimitadas</td><td class="yes">Ilimitadas</td></tr>
+        <tr><td>Sesiones personales / mes</td><td class="no">—</td><td class="yes">1</td><td class="yes">4</td></tr>
+        <tr><td>Plan de nutrición básico</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Invitado mensual</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+        <tr><td>Permanencia</td><td colspan="3">Sin permanencia en ningún plan</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="two" style="margin-top:3.5rem">
+      <div class="card">
+        <span class="tag">Herramienta</span><h2 style="font-size:1.6rem">Calculadora de IMC</h2>
+        <p>Referencia general de índice de masa corporal. No sustituye el consejo de un profesional sanitario.</p>
+        <form id="imc-form" novalidate>
+          <label>Peso (kg)<input type="number" id="peso" min="30" max="300" step="0.1" placeholder="Ej.: 72" required></label>
+          <label>Altura (cm)<input type="number" id="altura" min="100" max="250" step="1" placeholder="Ej.: 175" required></label>
+          <button class="btn" type="submit">Calcular IMC</button>
+          <p class="imc-result" id="imc-result" role="status" aria-live="polite">Tu resultado aparecerá aquí.</p>
+        </form>
+      </div>
+      <div>
+        <span class="tag">Preguntas frecuentes</span><h2 style="font-size:1.6rem">Antes de apuntarte</h2>
+        <article class="card" style="margin-bottom:1rem"><h3>¿Hay matrícula?</h3><p>No en esta práctica: solo la cuota mensual del plan elegido.</p></article>
+        <article class="card" style="margin-bottom:1rem"><h3>¿Puedo cambiar de plan?</h3><p>Sí, el cambio se aplica en el siguiente ciclo mensual.</p></article>
+        <article class="card"><h3>¿Puedo probar antes?</h3><p>Sí, la primera sesión es gratuita. <a href="contacto.html">Pídela desde contacto</a>.</p></article>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="container footer-grid">
+  <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">♥</span>PUL<span>SO</span></a>
+  <p>Gimnasio ficticio creado como práctica de diseño web.<br>Sin datos reales ni actividad comercial.</p></div>
+  <nav class="footer-links" aria-label="Enlaces del pie">
+    <a href="index.html">Inicio</a><a href="clases.html">Clases</a><a href="entrenadores.html">Entrenadores</a><a href="precios.html">Precios</a><a href="contacto.html">Contacto</a>
+  </nav>
+  <p>© <span data-year>2026</span> Pulso (ficticio)</p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

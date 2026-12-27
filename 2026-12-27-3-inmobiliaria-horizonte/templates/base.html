@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Horizonte, inmobiliaria ficticia de práctica. Viviendas inventadas con diseño profesional en FastAPI y Jinja2.">
+  <title>{% block titulo %}Horizonte · Inmobiliaria{% endblock %}</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <script src="/static/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Horizonte, ir al inicio">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-text">HORIZONTE<small>Inmobiliaria</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav id="menu-principal" class="main-nav" aria-label="Navegación principal" data-menu>
+        <a href="/" {% if pagina == 'inicio' %}aria-current="page" class="active"{% endif %}>Inicio</a>
+        <a href="/viviendas" {% if pagina == 'viviendas' %}aria-current="page" class="active"{% endif %}>Viviendas</a>
+        <a href="/nosotros" {% if pagina == 'nosotros' %}aria-current="page" class="active"{% endif %}>Nosotros</a>
+        <a href="/contacto" class="nav-cta {% if pagina == 'contacto' %}active{% endif %}" {% if pagina == 'contacto' %}aria-current="page"{% endif %}>Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    {% block contenido %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="/">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span class="brand-text">HORIZONTE<small>Inmobiliaria</small></span>
+        </a>
+        <p>Proyecto ficticio de práctica. Todas las viviendas, precios y testimonios son inventados.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <h2>Explorar</h2>
+        <a href="/">Inicio</a>
+        <a href="/viviendas">Viviendas</a>
+        <a href="/viviendas?tipo=piso">Pisos</a>
+        <a href="/viviendas?tipo=casa">Casas</a>
+        <a href="/viviendas?tipo=atico">Áticos</a>
+      </nav>
+      <nav aria-label="Enlaces de la empresa">
+        <h2>Horizonte</h2>
+        <a href="/nosotros">Nosotros</a>
+        <a href="/contacto">Contacto</a>
+        <a href="/viviendas?precio_max=200000">Hasta 200.000 €</a>
+      </nav>
+      <div>
+        <h2>Horario orientativo</h2>
+        <p>Lunes a viernes<br>9:30 – 19:30</p>
+        <p>Sábados<br>10:00 – 14:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Horizonte · Sitio de demostración sin actividad comercial real.</p>
+      <p>Hecho con Python, FastAPI y Jinja2.</p>
+    </div>
+  </footer>
+</body>
+</html>

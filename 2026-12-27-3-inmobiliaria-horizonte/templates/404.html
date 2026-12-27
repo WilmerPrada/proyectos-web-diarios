@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block titulo %}Página no encontrada · Horizonte{% endblock %}
+{% block contenido %}
+<section class="section container center-block">
+  <p class="error-code" aria-hidden="true">404</p>
+  <h1>Esta vivienda no está en el horizonte</h1>
+  <p>La página que buscas no existe o la vivienda ya no forma parte del catálogo ficticio.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="/viviendas">Ver viviendas</a>
+    <a class="btn btn-outline" href="/">Volver al inicio</a>
+  </div>
+</section>
+{% endblock %}

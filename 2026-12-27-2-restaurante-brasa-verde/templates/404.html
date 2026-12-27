@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block titulo %}Página no encontrada{% endblock %}
+{% block contenido %}
+<section class="page-hero"><div class="container center">
+  <p class="eyebrow">Error 404</p><h1>Esta mesa no existe.</h1>
+  <p class="lead">La página que buscas no está en nuestra carta.</p>
+  <p><a class="btn" href="{{ url_for('inicio') }}">Volver al inicio</a></p>
+</div></section>
+{% endblock %}

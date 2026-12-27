@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block titulo %}Reserva{% endblock %}
+{% block contenido %}
+<section class="page-hero"><div class="container">
+  <p class="eyebrow">Reserva</p><h1>Tu mesa, en un minuto.</h1>
+  <p class="lead">Completa el formulario de práctica. La reserva se guarda solo en memoria mientras el servidor está encendido.</p>
+</div></section>
+
+<section class="section container split split-form">
+  <div>
+    <h2>Antes de reservar</h2>
+    <ul class="feature-list">
+      <li><strong>Grupos</strong><span>Hasta 12 personas desde este formulario.</span></li>
+      <li><strong>Puntualidad</strong><span>Guardamos la mesa 15 minutos (regla ficticia).</span></li>
+      <li><strong>Alergias</strong><span>Cuéntanoslo en notas y lo tendremos en cuenta.</span></li>
+    </ul>
+    <div class="note-box">Horario ficticio: martes a domingo, 13:00–16:00 y 20:00–23:30.</div>
+  </div>
+
+  <div class="form-card">
+    {% if confirmacion %}
+    <div class="success" role="status">
+      <span class="success-icon" aria-hidden="true">✓</span>
+      <h2>¡Reserva recibida, {{ confirmacion.nombre }}!</h2>
+      <p>Código de práctica: <strong>{{ confirmacion.codigo }}</strong></p>
+      <ul>
+        <li><strong>Fecha:</strong> {{ confirmacion.fecha }}</li>
+        <li><strong>Hora:</strong> {{ confirmacion.hora }}</li>
+        <li><strong>Personas:</strong> {{ confirmacion.personas }}</li>
+        {% if confirmacion.notas %}<li><strong>Notas:</strong> {{ confirmacion.notas }}</li>{% endif %}
+      </ul>
+      <p>Esto es una confirmación de práctica; no se ha enviado ningún correo.</p>
+      <a class="btn" href="{{ url_for('carta') }}">Mientras tanto, mira la carta</a>
+      <a class="btn btn-ghost-dark" href="{{ url_for('reserva') }}">Hacer otra reserva</a>
+    </div>
+    {% else %}
+    {% if errores %}
+    <div class="errors" role="alert"><strong>Revisa el formulario:</strong><ul>{% for e in errores %}<li>{{ e }}</li>{% endfor %}</ul></div>
+    {% endif %}
+    <form method="post" action="{{ url_for('reserva') }}" id="form-reserva" novalidate>
+      <label for="nombre">Nombre</label>
+      <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre">
+      <div class="form-row">
+        <div><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date" required></div>
+        <div><label for="hora">Hora</label>
+          <select id="hora" name="hora" required>
+            <option value="">Elige…</option>
+            <option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option>
+            <option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option>
+          </select></div>
+      </div>
+      <label for="personas">Personas (1–12)</label>
+      <input id="personas" name="personas" type="number" min="1" max="12" value="2" required>
+      <label for="notas">Notas (opcional)</label>
+      <textarea id="notas" name="notas" rows="3" placeholder="Alergias, trona, mesa tranquila…"></textarea>
+      <p class="form-error" aria-live="polite"></p>
+      <button class="btn btn-block" type="submit">Confirmar reserva</button>
+      <p class="form-hint">Sin registro y sin datos reales: solo práctica.</p>
+    </form>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

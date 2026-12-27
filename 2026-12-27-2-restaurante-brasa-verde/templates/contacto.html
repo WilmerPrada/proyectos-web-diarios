@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titulo %}Contacto{% endblock %}
+{% block contenido %}
+<section class="page-hero"><div class="container">
+  <p class="eyebrow">Contacto</p><h1>Hablemos.</h1>
+  <p class="lead">Dirección y horario inventados para esta práctica. Para reservar, usa el formulario de reserva.</p>
+</div></section>
+
+<section class="section container">
+  <div class="cards">
+    <article class="value-card"><span aria-hidden="true">📍</span><h2>Dirección ficticia</h2><p>Calle de la Huerta 12<br>Barrio Verde</p></article>
+    <article class="value-card"><span aria-hidden="true">🕐</span><h2>Horario ficticio</h2><p>Martes a domingo<br>13:00–16:00 · 20:00–23:30<br>Lunes cerrado</p></article>
+    <article class="value-card"><span aria-hidden="true">🍽️</span><h2>Reservas</h2><p>La vía más rápida en esta demo es el formulario.</p><a class="btn btn-small" href="{{ url_for('reserva') }}">Reservar mesa</a></article>
+  </div>
+
+  <div class="split contact-extra">
+    <div class="map-placeholder" role="img" aria-label="Mapa ilustrativo ficticio del barrio"><span>Barrio Verde</span><strong>✦ Brasa Verde</strong><small>Calle de la Huerta 12</small></div>
+    <div>
+      <h2>Preguntas frecuentes</h2>
+      <details><summary>¿Hay opciones veganas?</summary><p>Sí, en esta carta ficticia hay entrantes, principales y postres aptos. Filtra la carta para explorarlos.</p></details>
+      <details><summary>¿Puedo reservar para un grupo?</summary><p>El formulario admite hasta 12 personas. Para grupos mayores, en un local real habría que contactar directamente.</p></details>
+      <details><summary>¿Este sitio es real?</summary><p>No. Es un proyecto de práctica con datos inventados, creado como escaparate de diseño web.</p></details>
+      <p><a class="btn btn-outline-dark" href="{{ url_for('carta') }}">Ver la carta</a></p>
+    </div>
+  </div>
+</section>
+{% endblock %}

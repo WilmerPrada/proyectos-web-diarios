@@ -1,0 +1,18 @@
+<article class="card" data-tipo="{{ v.tipo }}" data-precio="{{ v.precio }}">
+  <a class="card-media tono-{{ v.tono }}" href="/viviendas/{{ v.id }}" aria-label="Ver {{ v.titulo }}">
+    <span class="card-badge">{{ tipos[v.tipo] }}</span>
+    <span class="skyline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="sun" aria-hidden="true"></span>
+  </a>
+  <div class="card-body">
+    <p class="card-zone">{{ v.barrio }}</p>
+    <h3><a href="/viviendas/{{ v.id }}">{{ v.titulo }}</a></h3>
+    <p class="card-price">{{ v.precio | precio }}</p>
+    <ul class="specs" aria-label="Características principales">
+      <li><strong>{{ v.habitaciones }}</strong> hab.</li>
+      <li><strong>{{ v.banos }}</strong> baños</li>
+      <li><strong>{{ v.metros }}</strong> m²</li>
+    </ul>
+    <a class="card-link" href="/viviendas/{{ v.id }}">Ver vivienda <span aria-hidden="true">→</span></a>
+  </div>
+</article>
