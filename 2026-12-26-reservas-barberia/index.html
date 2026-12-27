@@ -9,21 +9,37 @@
 <body>
   <header class="hero">
     <nav>
-      <strong>BARBERÍA CENTRAL</strong>
-      <a href="#reserva">Reservar</a>
+      <a class="brand" href="index.html">BARBERÍA CENTRAL</a>
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="nav-cta" href="#reserva">Reservar</a>
+      </div>
     </nav>
     <div class="hero-text">
       <p class="eyebrow">Madrid · Desde 2015</p>
       <h1>Tu próximo corte, sin esperas.</h1>
       <p>Elige servicio, día y hora. Te confirmamos la reserva al momento.</p>
+      <p class="hero-actions">
+        <a class="button" href="#reserva">Reservar cita</a>
+        <a class="button ghost" href="servicios.html">Ver servicios</a>
+      </p>
     </div>
   </header>
 
   <main>
     <section class="services" aria-label="Servicios">
-      <article><h2>Corte clásico</h2><p>30 min</p><strong>15 €</strong></article>
-      <article><h2>Corte + barba</h2><p>50 min</p><strong>24 €</strong></article>
-      <article><h2>Arreglo de barba</h2><p>20 min</p><strong>10 €</strong></article>
+      <article><h2>Corte clásico</h2><p>30 min</p><strong>15 €</strong><p><a href="servicios.html#corte">Ver detalle →</a></p></article>
+      <article><h2>Corte + barba</h2><p>50 min</p><strong>24 €</strong><p><a href="servicios.html#completo">Ver detalle →</a></p></article>
+      <article><h2>Arreglo de barba</h2><p>20 min</p><strong>10 €</strong><p><a href="servicios.html#barba">Ver detalle →</a></p></article>
+    </section>
+
+    <section class="intro">
+      <h2>Una barbería de barrio, con oficio</h2>
+      <p>Llevamos desde 2015 cuidando cortes y barbas en Madrid. Conoce al equipo y nuestra forma de trabajar.</p>
+      <p><a href="nosotros.html">Conócenos →</a></p>
     </section>
 
     <section id="reserva" class="booking">
@@ -56,7 +72,15 @@
     </section>
   </main>
 
-  <footer>Proyecto de práctica de Wilmer Prada · HTML, CSS y JavaScript</footer>
+  <footer>
+    <nav class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p>Proyecto de práctica de Wilmer Prada · HTML, CSS y JavaScript</p>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

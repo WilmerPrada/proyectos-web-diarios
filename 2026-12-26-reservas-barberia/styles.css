@@ -15,3 +15,27 @@ button{grid-column:1/-1;padding:15px;border:0;border-radius:999px;background:#17
 button:hover{background:#2a2114}#confirmation{min-height:1.5em;font-weight:bold}
 footer{text-align:center;color:var(--muted);padding:28px}
 @media(max-width:640px){form{grid-template-columns:1fr}.services{margin-top:0}}
+.brand{color:var(--text);text-decoration:none}
+.nav-links{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.nav-links a{color:var(--muted);text-decoration:none}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--gold)}
+.nav-links .nav-cta{color:var(--gold);border:1px solid var(--gold);padding:9px 16px;border-radius:999px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.button{background:var(--gold);color:#171717;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:bold}
+.button.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.services a,.intro a,.detail a,.back a{color:var(--gold)}
+.intro{max-width:760px;margin:56px auto 0;text-align:center}
+.intro p{color:var(--muted);font-size:1.1rem}
+.page-hero{padding:28px clamp(20px,6vw,72px) 56px;background:radial-gradient(circle at 85% 10%,#4a3820,transparent 40%),linear-gradient(135deg,#171717,#090909)}
+.page-hero h1{margin:.6em 0 .2em}
+.page-hero>p{color:var(--muted);font-size:1.15rem;max-width:640px}
+.page{padding-top:12px}
+.detail{background:var(--panel);border:1px solid #333;border-left:3px solid var(--gold);padding:26px;border-radius:14px;margin:0 auto 18px;max-width:860px}
+.detail p{color:var(--muted)}
+.team{margin-top:28px}
+.back{text-align:center;margin-top:36px}
+.footer-links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.footer-links a{color:var(--muted);text-decoration:none}
+.footer-links a:hover{color:var(--gold)}
+textarea{width:100%;padding:13px;border:1px solid #bbb;border-radius:10px;font:inherit;background:white}
+.wide{grid-column:1/-1}

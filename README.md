@@ -1,7 +1,7 @@
 # Proyectos web diarios
 
-Proyectos web de práctica de Wilmer Prada, uno cada día. Cada carpeta contiene el código completo de una página con su propio diseño.
+Sitios web completos de práctica de Wilmer Prada, uno cada día. Cada carpeta contiene un sitio con varias páginas enlazadas, su propio diseño y su código completo.
 
 ## Proyectos
 
-- [2026-12-26 · Barbería Central — Página de reservas](2026-12-26-reservas-barberia/) — HTML, CSS y JavaScript. Servicios, precios y formulario de reserva con confirmación inmediata.
+- [2026-12-26 · Barbería Central](2026-12-26-reservas-barberia/) — Sitio completo con inicio, servicios, nosotros y contacto enlazados, formulario de reserva y diseño responsive en HTML, CSS y JavaScript.
